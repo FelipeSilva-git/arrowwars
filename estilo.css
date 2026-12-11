@@ -31,6 +31,17 @@ h3{font:400 18px/1.2 "Dela Gothic One";margin:0 0 8px;color:#fff}
 .lead{font-size:18px;color:var(--mute);max-width:640px;margin:0 0 6px}
 .small{font-size:13px;color:var(--mute)}
 
+/* abertura com vídeo */
+.hero h1{font-size:clamp(34px,4.8vw,60px)}
+.hero{display:grid;grid-template-columns:1fr 320px;gap:36px;align-items:center;margin-top:6px}
+.phone{position:relative;justify-self:center;width:300px;aspect-ratio:9/16;border-radius:38px;padding:9px;background:linear-gradient(160deg,#3a2a78,#0d0820 60%,#ff3fb4);box-shadow:0 0 0 3px var(--inkd),6px 6px 0 var(--inkd),0 0 60px #ff3fb455;transform:rotate(2deg)}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:30px;display:block;background:#140c2e}
+.somb{position:absolute;left:50%;bottom:-20px;z-index:2;transform:translateX(-50%) skewX(-8deg);display:inline-flex;align-items:center;gap:6px;border:2px solid var(--inkd);border-radius:10px;background:linear-gradient(180deg,#9af4ff,var(--cyan));color:#002a33;font:400 13px "Dela Gothic One";padding:8px 14px;box-shadow:3px 3px 0 var(--inkd);cursor:pointer;white-space:nowrap}
+.somb[aria-pressed="true"]{background:linear-gradient(180deg,var(--mag2),var(--mag));color:#fff}
+.live{position:absolute;top:-10px;right:-14px;transform:rotate(8deg);background:var(--red,#ff2d55);color:#fff;font:400 11px "Dela Gothic One";letter-spacing:.08em;padding:4px 10px;border:2px solid var(--inkd);border-radius:6px;box-shadow:2px 2px 0 var(--inkd)}
+.live::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#fff;margin-right:6px;vertical-align:1px;animation:pisca 1s infinite}
+@keyframes pisca{50%{opacity:.2}}
+
 /* cartas dos personagens */
 .roster{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:30px 0 10px}
 .ch{position:relative;border-radius:999px 999px 26px 26px;border:4px solid var(--c);overflow:hidden;aspect-ratio:3/5;background:#160e36;box-shadow:0 0 0 3px var(--inkd),0 0 22px color-mix(in srgb,var(--c) 45%,transparent);transition:transform .2s}
@@ -79,6 +90,7 @@ footer{max-width:960px;margin:0 auto;padding:22px 18px 40px;border-top:3px solid
 footer b{font:400 14px "Dela Gothic One";color:#fff;transform:skewX(-8deg);display:inline-block}
 
 @media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:18px}.phone{width:min(78vw,300px);transform:none;margin-bottom:14px}
   .roster{grid-template-columns:repeat(3,1fr)}.grid3{grid-template-columns:1fr}
   header{flex-direction:column;align-items:flex-start;gap:8px}nav a{padding:10px 12px;font-size:10px}
   body::before{font-size:280px}

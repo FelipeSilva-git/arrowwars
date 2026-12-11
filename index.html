@@ -13,10 +13,19 @@
   <nav><a class="on" href="./">Início</a><a href="privacidade.html">Privacidade</a><a href="excluir-conta.html">Excluir conta</a></nav>
 </header>
 <main>
-  <h1>Monte seu time.<br><em>Assista à batalha.</em></h1>
-  <p class="lead">Um jogo de batalhas automáticas 3 contra 3 para celular. Você escolhe os lutadores, o golpe e o elemento de cada um, e a luta acontece sozinha. A estratégia está na montagem do time.</p>
+  <section class="hero">
+    <div class="htxt">
+      <h1>Monte seu time.<br><em>Assista à batalha.</em></h1>
+      <p class="lead">Um jogo de batalhas automáticas 3 contra 3 para celular. Você escolhe os lutadores, o golpe e o elemento de cada um, e a luta acontece sozinha. A estratégia está na montagem do time.</p>
+      <div class="cta"><a class="btn" href="#">▶ Google Play</a><span class="stamp">EM BREVE</span></div>
+    </div>
+    <div class="phone">
+      <video id="abertura" src="abertura.mp4" poster="abertura.jpg" autoplay muted loop playsinline preload="auto" aria-label="Trechos de batalhas do ARROW WARS"></video>
+      <button class="somb" id="somb" type="button" aria-pressed="false">🔇 <span>Ligar som</span></button>
+      <span class="live">GAMEPLAY</span>
+    </div>
+  </section>
   <div class="roster"><div class="ch" style="--c:#3dff8a"><img src="a_kaito.jpg" alt="Kaito"><span class="kjs"><span class="kj" style="--e:#d4dce8">鋼</span><span class="kj" style="--e:#9dffd8">風</span></span><b>Kaito</b><small>inicial</small></div><div class="ch" style="--c:#ffd23f"><img src="a_volt.jpg" alt="Volt"><span class="kjs"><span class="kj" style="--e:#ffe94a">雷</span><span class="kj" style="--e:#d4dce8">鋼</span></span><b>Volt</b><small>comum</small></div><div class="ch" style="--c:#ff8fc8"><img src="a_sakura.jpg" alt="Sakura"><span class="kjs"><span class="kj" style="--e:#9dffd8">風</span><span class="kj" style="--e:#2f8bff">水</span></span><b>Sakura</b><small>raro</small></div><div class="ch" style="--c:#ffae00"><img src="a_ryu.jpg" alt="Ryu"><span class="kjs"><span class="kj" style="--e:#ff5a1f">炎</span><span class="kj" style="--e:#ffe94a">雷</span></span><b>Ryu</b><small>lendário</small></div><div class="ch" style="--c:#7fb8ff"><img src="a_koori.jpg" alt="Koori"><span class="kjs"><span class="kj" style="--e:#8fe9ff">氷</span><span class="kj" style="--e:#2f8bff">水</span></span><b>Koori</b><small>lendário</small></div><div class="ch" style="--c:#ff2e63"><img src="a_ashura.jpg" alt="Ashura"><span class="kjs"><span class="kj" style="--e:#d4dce8">鋼</span><span class="kj" style="--e:#ff5a1f">炎</span></span><b>Ashura</b><small>lendário</small></div></div>
-  <div class="cta"><a class="btn" href="#">▶ Google Play</a><span class="stamp">EM BREVE</span></div>
 
   <h2>Como funciona <i>戦</i></h2>
   <div class="grid3">
@@ -34,6 +43,12 @@
     <p class="small" style="margin:8px 0 0"><a href="privacidade.html">Política de privacidade</a> · <a href="excluir-conta.html">Como excluir sua conta</a> · <a href="privacidade.html#en">Privacy policy (English)</a></p>
   </div>
 </main>
+<script>
+(()=>{const v=document.getElementById('abertura'),b=document.getElementById('somb');
+ b.onclick=()=>{v.muted=!v.muted;if(!v.muted){v.volume=.7;v.play().catch(()=>{});}
+  b.innerHTML=(v.muted?'🔇 <span>Ligar som</span>':'🔊 <span>Som ligado</span>');b.setAttribute('aria-pressed',!v.muted);};
+ v.play().catch(()=>{});})();
+</script>
 <footer><span><b>ARROW WARS</b> · © 2026 Moura Studio</span><span><a href="privacidade.html">Privacidade</a> · <a href="excluir-conta.html">Excluir conta</a> · <a href="mailto:felipedmoura863@gmail.com">Contato</a></span></footer>
 </body>
 </html>
